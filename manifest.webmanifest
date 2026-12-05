@@ -1,0 +1,14 @@
+{
+  "name": "大唐笔试刷题",
+  "short_name": "大唐刷题",
+  "description": "大唐集团招聘笔试历年真题练习，按年份和模块做题，即时判定并收录错题。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1f4e79",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
