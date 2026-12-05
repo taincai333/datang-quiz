@@ -1,4 +1,4 @@
-var CACHE = "datang-quiz-v1";
+var CACHE = "datang-quiz-v2";
 var ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,7 @@ var ASSETS = [
   "./app.js",
   "./manifest.webmanifest",
   "./data/2020.js",
+  "./data/2025.js",
   "./images/2020/q36.jpg",
   "./images/2020/q37.jpg",
   "./images/2020/q38.jpg",
@@ -13,6 +14,12 @@ var ASSETS = [
   "./images/2020/q40.jpg",
   "./images/2020/data-1.jpg",
   "./images/2020/data-2.jpg",
+  "./images/2025/q46.jpg",
+  "./images/2025/q47.jpg",
+  "./images/2025/m2-1.jpg",
+  "./images/2025/m2-2.jpg",
+  "./images/2025/m3-1.jpg",
+  "./images/2025/m3-2.jpg",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
 ];

@@ -244,8 +244,22 @@ button { font: inherit; color: inherit; border: none; background: none; cursor: 
 .material[open] summary::before { content: "▾ "; }
 
 .mat-body { padding-top: 6px; }
-.mat-body p { margin: 0 0 10px; font-size: 14px; color: #33404f; }
+.mat-body p { margin: 0 0 10px; font-size: 14px; color: #33404f; white-space: pre-wrap; }
 .mat-body .fig { margin-top: 4px; }
+
+.mat-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 4px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.mat-table th, .mat-table td {
+  border: 1px solid var(--line);
+  padding: 5px 3px;
+  text-align: center;
+}
+.mat-table th { background: #f2f5f9; font-weight: 600; }
 
 .stem { font-size: 17px; line-height: 1.8; font-weight: 500; white-space: pre-wrap; word-break: break-word; }
 

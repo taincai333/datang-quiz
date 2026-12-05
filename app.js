@@ -212,14 +212,15 @@
 
     var materialHtml = "";
     if (mat) {
-      var open = q.moduleId === "data";
+      var open = mat.defaultOpen !== undefined ? mat.defaultOpen : q.moduleId === "data";
       var imgs = (mat.images || []).map(function (src) {
         return '<img class="fig" src="' + src + '" data-act="zoom" data-src="' + src + '" alt="材料图">';
       }).join("");
       materialHtml = "<details class=\"material\"" + (open ? " open" : "") + ">" +
         "<summary>" + esc(mat.name) + "</summary>" +
         '<div class="mat-body">' +
-        (mat.text ? "<p>" + esc(mat.text) + "</p>" : "") + imgs +
+        (mat.text ? "<p>" + esc(mat.text) + "</p>" : "") +
+        (mat.html || "") + imgs +
         "</div></details>";
     }
 
@@ -345,7 +346,7 @@
       "</div>" +
       '<div class="about">' +
       "<p>数据只保存在当前浏览器（localStorage），换电脑或清理浏览器前请先导出备份。</p>" +
-      "<p>年份题库正在陆续整理，目前可用：2020 年。题目、答案与解析来自 PDF 真题资料，录入时已做一致性检查，仍建议以原卷为准。</p>" +
+      "<p>年份题库正在陆续整理，目前可用：2020、2025 年。题目、答案与解析来自 PDF 真题资料，录入时已做一致性检查，仍建议以原卷为准。</p>" +
       "</div>" +
       '<input type="file" id="importFile" accept="application/json,.json" hidden>' +
       "</div>";
